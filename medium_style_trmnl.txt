@@ -1,0 +1,31 @@
+
+<div class="layout">
+  <div class="columns">
+    <div class="column">
+      <div
+        class="list"
+        data-list-limit="true"
+        data-list-max-height="330"
+        data-list-hidden-count="true"
+        data-list-max-columns="1"
+        style="font-size: 0.9em; line-height: 1.0;"
+        >
+        <span class="label label--small">My Important Tasks</span>
+
+        {% for task in google_tasks_123456.tasks %}
+        <div class="item">
+          <div class="meta">
+            <span class="index">{{ forloop.index }}</span>
+          </div>
+          <div class="content">
+            <span class="value value--small">
+              {{ task.content }}
+            </span>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</div>
+
